@@ -1,0 +1,5 @@
+lifecycle_state,customers,frequency_median,tenure_days_median,total_orders_median,cancellation_rate_median,churn_rate
+Active buyer,2625,2.2059,322.0,22.0,0.0,0.0312
+At-risk buyer,7534,1.0,25.0,1.0,0.0,0.3701
+Declining buyer,2430,1.0,98.0,3.0,1.5,0.2942
+Occasional buyer,8530,0.8136,203.0,6.0,0.0,0.1315
