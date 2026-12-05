@@ -10,7 +10,7 @@ Break Through Tech AI Studio, Fall 2026 · Amazon 1A
 |-------------------|------------------------|-----------------------------------------------------------------------------------------------|
 | Noemie Florant    | @emielol               | Data loading, feature engineering, logistic regression, model evaluation, lifecycle clustering |
 | Siya Timsina      | @athensara             | Missing values, feature engineering, code cleanup, model evaluation, risk summaries           |
-| Sanchita Modi     | @sanchitamodi          | Missing values, feature table, logistic regression, random forest, lifecycle clustering, SHAP |
+| Sanchita Modi     | @sanchitamodi          | Missing values, feature table, logistic regression, random forest, lifecycle clustering, SHAP explainability|
 | Juan Apolo        | @Vn0m                  | 90-day churn label, behavioral drift features, model comparison, README                       |
 | Emily Yang        | @emilyyng              | EDA, random forest, XGBoost, SHAP explainability, risk summaries                              |
 | Anindita Bhowmik  | @anindita-bhowmik28    | 90-day churn label, EDA, behavioral drift features, model comparison, risk summaries          |
