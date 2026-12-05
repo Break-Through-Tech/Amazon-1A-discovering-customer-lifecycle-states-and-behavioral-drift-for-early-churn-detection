@@ -14,7 +14,7 @@ Break Through Tech AI Studio, Fall 2026 · Amazon 1A
 | Juan Apolo        | @Vn0m                  | 90-day churn label, behavioral drift features, model comparison, README                       |
 | Emily Yang        | @emilyyng              | EDA, random forest, XGBoost, SHAP explainability, risk summaries                              |
 | Anindita Bhowmik  | @anindita-bhowmik28    | 90-day churn label, EDA, behavioral drift features, model comparison, risk summaries          |
-| Meher Khatoon     | @meherkhatoon28-debug  | Feature table, random forest, XGBoost, SHAP explainability                                    |
+| Meher Khatoon     | @meherkhatoon28-debug  | Missing values, feature table, random forest, XGBoost, SHAP explainability, presentation      |
 
 ---
 
